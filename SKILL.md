@@ -1,6 +1,6 @@
 ---
-name: distribute-before-you-launch
-description: Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels.
+name: distribute-first
+description: Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post. Use when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Covers: One canonical home; Answer-engine surface (AEO/GEO); Search indexing; Registries and directories. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -30,3 +30,68 @@ Launching to silence: no indexable page, no metadata, no directory or registry p
 - Submitted is not listed, listed is not indexed, indexed is not ranking. Verify each state separately.
 - Never buy fake installs, stars, upvotes or reviews. Manufactured signals destroy the trust distribution is meant to build.
 - Teach the reflex in one line: canonical home, answer surface, registries, then launch.
+
+## When to use this
+
+Use distribute-first when when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Plan distribution, SEO, AEO and GEO before launching a product, skill, site or post.
+
+**Why:** Building is half the work. Undiscovered quality and nonexistent quality look identical from outside. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: **One canonical home; **Answer-engine surface (AEO/GEO); **Search indexing; **Registries and directories; **Launch channels in order; **Metadata everywhere; **Maintenance signal; **One canonical home; **Answer-engine surface (AEO/GEO); **Search indexing; **Registries and directories; **Launch channels in order; **Metadata everywhere; **Maintenance signal. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when launching anything public, when good work gets no discovery, or when preparing search indexing, directories, registries and launch channels. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["One canonical home"] --> S1["Answerengine surface AEOGEO"] --> S2["Search indexing"] --> S3["Registries and directories"] --> S4["Launch channels in order"] --> S5["Metadata everywhere"] --> S6["Maintenance signal"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **One canonical home:** a public page with a clear title, meta description, canonical URL and structured data describing what it is, who made it and who it is for.
+2. **Answer-engine surface (AEO/GEO):** direct answers to the questions people ask AI about this topic, an llms.txt or equivalent summary, and facts an AI can cite without guessing.
+3. **Search indexing:** sitemap, robots rules that allow crawling, internal links, and verification that pages are actually indexed, not just submitted.
+4. **Registries and directories:** list where your audience already searches. Prefer automatic indexing from your public source; submit manually only where required, and verify listed, not just submitted.
+5. **Launch channels in order:** community first for feedback, then launch boards, then broad announcement. One channel at a time, maker present, no fake engagement.
+6. **Metadata everywhere:** topics, keywords and descriptions on every repo, profile and listing, written for search terms real people use.
+7. **Maintenance signal:** changelog, releases and visible recent activity. Dead-looking projects do not get adopted.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Submitted is not listed, listed is not indexed, indexed is not ranking. Verify each state separately.
+- Never buy fake installs, stars, upvotes or reviews. Manufactured signals destroy the trust distribution is meant to build.
+- Teach the reflex in one line: canonical home, answer surface, registries, then launch.
+
+## Finish checklist
+
+- [ ] One canonical home
+- [ ] Answerengine surface AEOGEO
+- [ ] Search indexing
+- [ ] Registries and directories
+- [ ] Launch channels in order
+- [ ] Metadata everywhere
+- [ ] Maintenance signal
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
